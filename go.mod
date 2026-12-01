@@ -6,7 +6,7 @@ toolchain go1.26.11
 
 require (
 	github.com/grafana/xk6-sql v1.2.4
-	github.com/mattn/go-sqlite3 v1.14.52
+	github.com/mattn/go-sqlite3 v1.14.53
 )
 
 require (
